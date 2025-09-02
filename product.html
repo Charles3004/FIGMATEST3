@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Details | Shop.co</title>
+  <link rel="stylesheet" href="styles.css" type="text/css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Header -->
+<header>
+  <h1>Shop.co</h1>
+  <nav class="site-navigation">
+    <ul class="site-menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="cart.html">Cart</a></li>
+      <li><a href="category.html">Category</a></li>
+      <li><a href="product-details.html">Product Details</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+  <!-- Product Section -->
+  <div class="container">
+    <div class="product-details">
+      <img src="images/Gradient T-shirt.avif" alt="Product Image" class="product-img" />
+
+      <div class="product-info">
+        <h1>Gradient Graphic T-shirt</h1>
+        <div class="price">#45,000</div>
+        <div class="review">
+          <span class="stars">★★★★★</span>
+          <span style="margin-left: 1rem;">4/5 (451 Reviews)</span>
+        </div>
+        <p>This t-shirt is comfortable and stylish with vibrant print quality. Ideal for casual wear and available in all sizes.</p>
+
+        <label for="size">Size:</label>
+        <select id="size">
+          <option>Small</option>
+          <option>Medium</option>
+          <option>Large</option>
+        </select>
+
+        <br /><br />
+        <label for="quantity">Quantity:</label>
+        <input id="quantity" type="number" value="1" min="1" />
+
+        <br /><br />
+        <button onclick="addToCart()">Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- Tabs -->
+    <div class="tab-nav">
+      <div>Product Details</div>
+      <div class="active">Rating & Reviews</div>
+      <div>FAQs</div>
+    </div>
+
+    <!-- Reviews -->
+    <div class="review-card">
+      <strong>Mercy D.</strong> <span style="color: green;">✔</span><br />
+      ⭐⭐⭐⭐<br />
+      "I absolutely love this t-shirt. It's now my go-to shirt!"<br />
+      <small>Posted on March 14, 2025</small>
+    </div>
+
+    <div class="review-card">
+      <strong>Chris M.</strong> <span style="color: green;">✔</span><br />
+      ⭐⭐⭐⭐⭐<br />
+      "Exceeded expectations. Perfect print quality and vibrant colors."<br />
+      <small>Posted on April 9, 2025</small>
+    </div>
+
+    <div class="review-card">
+      <strong>Ethan R.</strong> <span style="color: green;">✔</span><br />
+      ⭐⭐⭐⭐<br />
+      "Minimalist yet stylish. The fit is perfect."<br />
+      <small>Posted on August 16, 2024</small>
+    </div>
+
+    <div style="text-align: center;">
+      <button>Load More Reviews</button>
+    </div>
+  </div>
+
+  <!-- Newsletter & Footer -->
+  <div class="footer">
+    <h2>STAY UP TO DATE ABOUT OUR LATEST OFFERS</h2>
+    <div class="subscribe">
+      <input type="email" placeholder="Enter your email address" />
+      <button>Subscribe to Newsletter</button>
+    </div>
+  </div>
+
+<footer>
+  <p>&copy; 2025 Shop.co | All Rights Reserved</p>
+</footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>

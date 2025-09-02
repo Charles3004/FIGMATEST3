@@ -1,0 +1,450 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "Gradient Graphic T-shirt",
+      "category": "Men",
+      "description": "Comfortable and stylish with vibrant print quality. Ideal for casual wear.",
+      "price": 55000,
+      "imageUrl": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600",
+      "reviews": {
+        "stars": 4,
+        "count": 451
+      },
+      "size": ["Small", "Medium", "Large", "XL"],
+      "quantity": 1,
+      "inStock": true
+    },
+    {
+      "id": 2,
+      "title": "Classic Denim Jeans",
+      "category": "Men",
+      "description": "Premium quality denim with perfect fit and comfort for all-day wear.",
+      "price": 65000,
+      "imageUrl": "https://images.pexels.com/photos/1082529/pexels-photo-1082529.jpeg?w=600",
+      "reviews": {
+        "stars": 5,
+        "count": 892
+      },
+      "size": ["28", "30", "32", "34", "36"],
+      "quantity": 1,
+      "inStock": true
+    },
+    {
+      "id": 3,
+      "title": "Floral Summer Dress",
+      "category": "Women",
+      "description": "Lightweight and breathable floral dress perfect for summer outings.",
+      "price": 55000,
+      "imageUrl": "https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?w=600",
+      "reviews": {
+        "stars": 4,
+        "count": 723
+      },
+      "size": ["S", "M", "L"],
+      "quantity": 1,
+      "inStock": true
+    },
+    {
+      "id": 4,
+      "title": "Kids Cartoon Printed Tee",
+      "category": "Children",
+      "description": "Soft cotton t-shirt with fun cartoon prints for kids.",
+      "price": 25000,
+      "imageUrl": "https://images.pexels.com/photos/5878506/pexels-photo-5878506.jpeg?w=600",
+      "reviews": {
+        "stars": 4,
+        "count": 312
+      },
+      "size": ["4-5Y", "6-7Y", "8-9Y"],
+      "quantity": 1,
+      "inStock": true
+    },
+    {
+      "id": 5,
+      "title": "Formal White Shirt",
+      "category": "Men",
+      "description": "Crisp white shirt for formal occasions with premium cotton fabric.",
+      "price": 48000,
+      "imageUrl": "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?w=600",
+      "reviews": {
+        "stars": 4,
+        "count": 567
+      },
+      "size": ["S", "M", "L", "XL"],
+      "quantity": 1,
+      "inStock": true
+    },
+    {
+      "id": 6,
+      "title": "Yoga Pants",
+      "category": "Women",
+      "description": "Stretchy and comfortable yoga pants for workouts or casual wear.",
+      "price": 38000,
+      "imageUrl": "https://images.pexels.com/photos/6858611/pexels-photo-6858611.jpeg?w=600",
+      "reviews": {
+        "stars": 5,
+        "count": 1024
+      },
+      "size": ["XS", "S", "M", "L"],
+      "quantity": 1,
+      "inStock": true
+    },
+    {
+      "id": 7,
+      "title": "Kids Hooded Jacket",
+      "category": "Children",
+      "description": "Warm and cozy hooded jacket for chilly days.",
+      "price": 42000,
+      "imageUrl": "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=600",
+      "reviews": {
+        "stars": 4,
+        "count": 189
+      },
+      "size": ["2-3Y", "4-5Y", "6-7Y"],
+      "quantity": 1,
+      "inStock": true
+    },
+    {
+      "id": 8,
+      "title": "Leather Wallet",
+      "category": "Men",
+      "description": "Genuine leather wallet with multiple card slots and cash compartment.",
+      "price": 35000,
+      "imageUrl": "https://images.pexels.com/photos/2905238/pexels-photo-2905238.jpeg?w=600",
+      "reviews": {
+        "stars": 4,
+        "count": 278
+      },
+      "quantity": 1,
+      "inStock": true
+    },
+    {
+      "id": 9,
+      "title": "Silk Scarf",
+      "category": "Women",
+      "description": "Elegant silk scarf with beautiful patterns for any occasion.",
+      "price": 28000,
+      "imageUrl": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600",
+      "reviews": {
+        "stars": 4,
+        "count": 156
+      },
+      "quantity": 1,
+      "inStock": true
+    },
+    {
+      "id": 10,
+      "title": "Kids Backpack",
+      "category": "Children",
+      "description": "Colorful and durable backpack for school or travel.",
+      "price": 32000,
+      "imageUrl": "https://images.pexels.com/photos/1092671/pexels-photo-1092671.jpeg?w=600",
+      "reviews": {
+        "stars": 5,
+        "count": 421
+      },
+      "quantity": 1,
+      "inStock": true
+    },
+    {
+      "id": 11,
+      "title": "Athletic Shorts",
+      "category": "Men",
+      "description": "Breathable athletic shorts for sports or casual wear.",
+      "price": 29000,
+      "imageUrl": "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=600",
+      "reviews": {
+        "stars": 4,
+        "count": 387
+      },
+      "size": ["S", "M", "L", "XL"],
+      "quantity": 1,
+      "inStock": true
+    },
+    {
+      "id": 12,
+      "title": "Wrap Dress",
+      "category": "Women",
+      "description": "Flattering wrap dress that suits all body types.",
+      "price": 52000,
+      "imageUrl": "https://images.pexels.com/photos/1007018/pexels-photo-1007018.jpeg?w=600",
+      "reviews": {
+        "stars": 5,
+        "count": 678
+      },
+      "size": ["S", "M", "L"],
+      "quantity": 1,
+      "inStock": true
+    },
+    {
+      "id": 13,
+      "title": "Kids Sneakers",
+      "category": "Children",
+      "description": "Comfortable and stylish sneakers for active kids.",
+      "price": 38000,
+      "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600",
+      "reviews": {
+        "stars": 4,
+        "count": 254
+      },
+      "size": ["10", "11", "12", "13", "1"],
+      "quantity": 1,
+      "inStock": true
+    },
+    {
+      "id": 14,
+      "title": "Polo Shirt",
+      "category": "Men",
+      "description": "Classic polo shirt for smart casual occasions.",
+      "price": 35000,
+      "imageUrl": "https://images.pexels.com/photos/9558699/pexels-photo-9558699.jpeg?w=600",
+      "reviews": {
+        "stars": 4,
+        "count": 432
+      },
+      "size": ["S", "M", "L", "XL"],
+      "quantity": 1,
+      "inStock": true
+    },
+    {
+      "id": 15,
+      "title": "Maxi Skirt",
+      "category": "Women",
+      "description": "Flowy maxi skirt perfect for summer days.",
+      "price": 45000,
+      "imageUrl": "https://images.unsplash.com/photo-1539008835657-9e8e9680e956?w=600",
+      "reviews": {
+        "stars": 4,
+        "count": 289
+      },
+      "size": ["S", "M", "L"],
+      "quantity": 1,
+      "inStock": true
+    },
+    {
+      "id": 16,
+      "title": "Kids Raincoat",
+      "category": "Children",
+      "description": "Waterproof raincoat with fun designs for rainy days.",
+      "price": 34000,
+      "imageUrl": "https://images.pexels.com/photos/50692/brothers-family-siblings-boys-50692.jpeg?w=600",
+      "reviews": {
+        "stars": 4,
+        "count": 176
+      },
+      "size": ["3-4Y", "5-6Y", "7-8Y"],
+      "quantity": 1,
+      "inStock": true
+    },
+    {
+      "id": 17,
+      "title": "Chino Pants",
+      "category": "Men",
+      "description": "Versatile chino pants that can be dressed up or down.",
+      "price": 50000,
+      "imageUrl": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=600",
+      "reviews": {
+        "stars": 4,
+        "count": 321
+      },
+      "size": ["30", "32", "34", "36"],
+      "quantity": 1,
+      "inStock": true
+    },
+    {
+      "id": 18,
+      "title": "Blouse",
+      "category": "Women",
+      "description": "Elegant blouse suitable for office or special occasions.",
+      "price": 42000,
+      "imageUrl": "https://images.pexels.com/photos/4050387/pexels-photo-4050387.jpeg?w=600",
+      "reviews": {
+        "stars": 4,
+        "count": 543
+      },
+      "size": ["S", "M", "L"],
+      "quantity": 1,
+      "inStock": true
+    },
+    {
+      "id": 19,
+      "title": "Kids Leggings",
+      "category": "Children",
+      "description": "Soft and stretchy leggings for active kids.",
+      "price": 22000,
+      "imageUrl": "https://images.unsplash.com/photo-1604917019117-259155f90195?w=600",
+      "reviews": {
+        "stars": 5,
+        "count": 198
+      },
+      "size": ["4-5Y", "6-7Y", "8-9Y"],
+      "quantity": 1,
+      "inStock": true
+    },
+    {
+      "id": 20,
+      "title": "Hooded Sweatshirt",
+      "category": "Men",
+      "description": "Comfortable hoodie for casual wear in cooler weather.",
+      "price": 55000,
+      "imageUrl": "https://images.pexels.com/photos/8532616/pexels-photo-8532616.jpeg?w=600",
+      "reviews": {
+        "stars": 5,
+        "count": 765
+      },
+      "size": ["S", "M", "L", "XL"],
+      "quantity": 1,
+      "inStock": true
+    },
+    {
+      "id": 21,
+      "title": "Denim Jacket",
+      "category": "Women",
+      "description": "Classic denim jacket that never goes out of style.",
+      "price": 65000,
+      "imageUrl": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600",
+      "reviews": {
+        "stars": 5,
+        "count": 876
+      },
+      "size": ["S", "M", "L"],
+      "quantity": 1,
+      "inStock": true
+    },
+    {
+      "id": 22,
+      "title": "Kids Pajama Set",
+      "category": "Children",
+      "description": "Soft and cozy pajama set for comfortable nights.",
+      "price": 28000,
+      "imageUrl": "https://images.pexels.com/photos/4947748/pexels-photo-4947748.jpeg?w=600",
+      "reviews": {
+        "stars": 4,
+        "count": 143
+      },
+      "size": ["2-3Y", "4-5Y", "6-7Y"],
+      "quantity": 1,
+      "inStock": true
+    },
+    {
+      "id": 23,
+      "title": "Cargo Shorts",
+      "category": "Men",
+      "description": "Durable cargo shorts with multiple pockets for outdoor activities.",
+      "price": 38000,
+      "imageUrl": "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?w=600",
+      "reviews": {
+        "stars": 4,
+        "count": 287
+      },
+      "size": ["S", "M", "L", "XL"],
+      "quantity": 1,
+      "inStock": true
+    },
+    {
+      "id": 24,
+      "title": "Knit Sweater",
+      "category": "Women",
+      "description": "Warm and stylish knit sweater for winter fashion.",
+      "price": 58000,
+      "imageUrl": "https://images.pexels.com/photos/1021291/pexels-photo-1021291.jpeg?w=600",
+      "reviews": {
+        "stars": 5,
+        "count": 654
+      },
+      "size": ["S", "M", "L"],
+      "quantity": 1,
+      "inStock": true
+    },
+    {
+      "id": 25,
+      "title": "Kids Baseball Cap",
+      "category": "Children",
+      "description": "Adjustable baseball cap to protect from the sun.",
+      "price": 15000,
+      "imageUrl": "https://images.unsplash.com/photo-1575425186775-b8de9a427e67?w=600",
+      "reviews": {
+        "stars": 4,
+        "count": 87
+      },
+      "quantity": 1,
+      "inStock": true
+    },
+    {
+      "id": 26,
+      "title": "Dress Shoes",
+      "category": "Men",
+      "description": "Elegant leather dress shoes for formal occasions.",
+      "price": 85000,
+      "imageUrl": "https://images.pexels.com/photos/19090/pexels-photo.jpg?w=600",
+      "reviews": {
+        "stars": 4,
+        "count": 432
+      },
+      "size": ["8", "9", "10", "11"],
+      "quantity": 1,
+      "inStock": true
+    },
+    {
+      "id": 27,
+      "title": "Evening Gown",
+      "category": "Women",
+      "description": "Stunning evening gown for special events and parties.",
+      "price": 95000,
+      "imageUrl": "https://images.unsplash.com/photo-1539008835657-9e8e9680e956?w=600",
+      "reviews": {
+        "stars": 5,
+        "count": 321
+      },
+      "size": ["S", "M", "L"],
+      "quantity": 1,
+      "inStock": true
+    },
+    {
+      "id": 28,
+      "title": "Kids Swimwear Set",
+      "category": "Children",
+      "description": "UV protection swimwear set for beach or pool.",
+      "price": 32000,
+      "imageUrl": "https://images.pexels.com/photos/1441151/pexels-photo-1441151.jpeg?w=600",
+      "reviews": {
+        "stars": 4,
+        "count": 154
+      },
+      "size": ["4-5Y", "6-7Y", "8-9Y"],
+      "quantity": 1,
+      "inStock": true
+    },
+    {
+      "id": 29,
+      "title": "Winter Coat",
+      "category": "Men",
+      "description": "Heavy-duty winter coat for extreme cold weather.",
+      "price": 120000,
+      "imageUrl": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600",
+      "reviews": {
+        "stars": 5,
+        "count": 543
+      },
+      "size": ["S", "M", "L", "XL"],
+      "quantity": 1,
+      "inStock": true
+    },
+    {
+      "id": 30,
+      "title": "Casual Blazer",
+      "category": "Women",
+      "description": "Lightweight blazer perfect for smart casual outfits.",
+      "price": 75000,
+      "imageUrl": "https://images.pexels.com/photos/4050387/pexels-photo-4050387.jpeg?w=600",
+      "reviews": {
+        "stars": 4,
+        "count": 432
+      },
+      "size": ["S", "M", "L"],
+      "quantity": 1,
+      "inStock": true
+    }
+  ]
+}

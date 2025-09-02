@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cart - Shop.co</title>
+  <link rel="stylesheet" href="styles.css" type="text/css"/>
+</head>
+<body>
+
+<header>
+  <h1>Shop.co</h1>
+  <nav class="site-navigation">
+    <ul class="site-menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="category.html">Category</a></li>
+      <li><a href="product.html">Product</a></li>
+      <li><a href="product-details.html">Product Details</a></li>
+    </ul>
+  </nav>
+</header>
+
+  <main class="cart-container">
+    <div class="cart-title">Your Cart</div>
+
+    <div class="cart-items">
+      <!-- Item 1 -->
+      <div class="cart-item">
+        <div class="item-info">
+          <img src="images/Gradient T-shirt.avif" alt="Gradient Graphic T-shirt" />
+          <div class="item-details">
+            <div>Gradient Graphic T-shirt</div>
+            <div class="item-price">#40,000</div>
+          </div>
+        </div>
+        <div class="quantity-controls">
+          <button>-</button>
+          <span class="item-qty">1</span>
+          <button>+</button>
+        </div>
+        <div class="item-total">#40,000</div>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="cart-item">
+        <div class="item-info">
+          <img src="images/MENS-KHAKI-OVERSIZED-HOODIE.jpg.webp" alt="Khaki Oversized Hoodie" />
+          <div class="item-details">
+            <div>Khaki Oversized Hoodie</div>
+            <div class="item-price">#25,000</div>
+          </div>
+        </div>
+        <div class="quantity-controls">
+          <button>-</button>
+          <span class="item-qty">2</span>
+          <button>+</button>
+        </div>
+        <div class="item-total">#50,000</div>
+      </div>
+    </div>
+
+    <div class="summary">
+      <h3>Order Summary</h3>
+      <div class="summary-item">
+        <span>Subtotal</span>
+        <span>#90,000</span>
+      </div>
+      <div class="summary-item">
+        <span>Shipping</span>
+        <span>#5,000</span>
+      </div>
+      <div class="summary-item">
+        <span>Total</span>
+        <span><strong>#95,000</strong></span>
+      </div>
+      <button class="checkout-btn">Go to Checkout</button>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Shop.co | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

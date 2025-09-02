@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clothing Collection</title>
+    <link rel="stylesheet" href="css/shopStyle.css" type="text/css">
+</head>
+<body onload="fetchProducts()">
+    <h1>Clothing Collection</h1>
+    
+    <div class="category-filter">
+        <button onclick="filterProducts('all')">All</button>
+        <button onclick="filterProducts('Men')">Men</button>
+        <button onclick="filterProducts('Women')">Women</button>
+        <button onclick="filterProducts('Children')">Children</button>
+    </div>
+    
+    <div class="container" id="products-container">
+        <!-- Products will be inserted here by JavaScript -->
+    </div>
+
+    <script src="js/index.js"></script>
+</body>
+</html>

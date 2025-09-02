@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Product Detail</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+    <header>
+        <h1>Shop.co</h1>
+        <nav class="site-navigation">
+            <ul class="site-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="category.html">Category</a></li>
+                <li><a href="product.html">Product</a></li>
+            </ul>
+      </nav>
+    </header>
+
+    <section class="reviews-section">
+        <div class="tabs">
+            <button class="tab active">Product Details</button>
+            <button class="tab active">Rating & Reviews</button>
+            <button class="tab">FAQs</button>
+        </div>
+
+        <div class="reviews-header">
+            <h2>All Reviews <span>(451)</span></h2>
+            <div class="review-controls">
+                <select>
+                    <option>Latest</option>
+                    <option>Highest Rated</option>
+                </select>
+                <button class="write-review">Write a Review</button>
+            </div>
+        </div>
+
+        <div class="review-list">
+            <div class="review-card">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p><strong>Samantha D.</strong> <span class="verified">✔️</span></p>
+                    <p>"I absolutely love this t-shirt... It's become my favorite go-to shirt."</p>
+                    <span class="date">Posted on December 14, 2024</span>
+            </div>
+
+            <div class="review-card">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p><strong>Alex M.</strong> <span class="verified">✔️</span></p>
+                    <p>"Exceeded my expectations! Colors vibrant, quality top-notch."</p>
+                    <span class="date">Posted on August 15, 2024</span>
+            </div>
+
+              <!-- More review cards as needed -->
+        </div>
+        <button class="load-more">Load More Reviews</button>
+    </section>
+
+  <section class="related-products">
+    <h2>You Might Also Like</h2>
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="images/T-shirt.webp" alt="Polo Shirt"/>
+        <h4>Polo with Contrast Trims</h4>
+        <p>#32,000 <span class="old-price">#40,000</span> <span class="discount">-20%</span></p>
+      </div>
+
+      <div class="product-card">
+        <img src="images/Gradient Graphic T-shirt.webp" alt="Graphic Shirt"/>
+        <h4>Gradient Graphic T-shirt</h4>
+        <p>#45,000</p>
+      </div>
+
+      <!-- Add more as needed -->
+    </div>
+  </section>
+
+  <section class="newsletter">
+    <h2>STAY UPTO DATE ABOUT OUR LATEST OFFERS</h2>
+    <div class="newsletter-form">
+      <input type="email" placeholder="Enter your email address"/>
+      <button>Subscribe to Newsletter</button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
